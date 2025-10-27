@@ -1,0 +1,100 @@
+import java.util.Scanner;
+
+public class EjercicioCincoPuntoSiete {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char letra;
+
+        do {
+            System.out.print("Ingrese una letra: ");
+            letra = sc.next().toLowerCase().charAt(0);
+        } while (letra != 'a' && letra != 'e' && letra != 'i' && letra != 'o' && letra != 'u');
+
+        System.out.println("Primera vocal encontrada: " + letra);
+        sc.close();
+    }
+}
+
+
+import java.util.Scanner;
+
+public class EjercicioCincoPuntoNueve {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char respuesta;
+
+        do {
+            System.out.print("¿Desea continuar? (S/N): ");
+            respuesta = sc.next().toUpperCase().charAt(0);
+        } while (respuesta != 'S' && respuesta != 'N');
+
+        System.out.println("Respuesta aceptada: " + respuesta);
+        sc.close();
+    }
+}
+
+
+import java.util.Scanner;
+
+public class EjercicioCincoPuntoDiez {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int numero;
+
+        do {
+            System.out.print("Ingrese un número entre 1 y 5: ");
+            numero = sc.nextInt();
+        } while (numero < 1 || numero > 5);
+
+        System.out.println("Número correcto: " + numero);
+        sc.close();
+    }
+}
+
+
+
+public class EjercicioCincoPuntoTrece {
+    public static void main(String[] args) {
+        int numero = 2;
+        int suma = 0;
+
+        while (numero <= 100) {
+            suma += numero;
+            numero += 2;
+        }
+
+        System.out.println("La suma de los números pares hasta 100 es: " + suma);
+    }
+}
+
+
+
+import java.util.Scanner;
+
+public class EjercicioCincoPuntoCatorce {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Introduce un número entero: ");
+        int n = sc.nextInt();
+        int factorial = 1;
+        int i = 1;
+
+        while (i <= n) {
+            factorial *= i;
+            i++;
+        }
+
+        System.out.println("El factorial de " + n + " es: " + factorial);
+        sc.close();
+    }
+}
+
+
+
+public class EjercicioCincoPuntoQuince {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(i);
+        }
+    }
+}
